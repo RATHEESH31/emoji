@@ -1,0 +1,51 @@
+.main_div{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    margin: auto;
+    margin-top: 7%;
+}
+
+.face{
+    height: 250px;
+    width: 250px;
+    background:linear-gradient(yellow,rgb(255, 166, 0),yellow,orange);
+    border-radius: 50%;
+    margin-top: 15%;
+    margin-left:40%;
+    position: absolute;
+    border: 0.5px solid black;
+    box-shadow: 1px 1px 10px black;
+}
+
+.reye ,.leye{
+    height: 40px;
+    width: 20px;
+    background: black;
+    border-radius: 50%;
+}
+
+.eyes{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 75px;
+}
+.mouth
+{
+    height: 45px;
+    width: 130px;
+    border: 5px solid brown;
+    background: black;
+    border-radius: 10px 10px 50px 50px;
+    margin-top: 35px;
+    margin-left: 56px;
+    /* position: absolute; */
+}
+.teeth
+{
+    height: 21px;
+    width: 130px;
+    background: white;
+    border-radius: 5px 5px 10px 10px;
+    margin top :10px; ;
+}
